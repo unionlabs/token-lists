@@ -1,17 +1,17 @@
 {
   "$schema": "https://raw.githubusercontent.com/unionlabs/token-lists/main/data/tokenlist.schema.json",
-  "name": "Xion Testnet Token List",
+  "name": "Verona Testnet Token List",
   "keywords": [],
   "tags": {},
-  "timestamp": "2025-04-29T15:00:00Z",
+  "timestamp": "2026-12-22T22:00:00Z",
   "tokens": [
     {
       "chainId": "xion-testnet-2",
       "address": "uxion",
-      "symbol": "XION",
+      "symbol": "VERONA",
       "decimals": 6,
-      "name": "xion",
-      "logoURI": "https://raw.githubusercontent.com/unionlabs/token-lists/main/logos/XION.png"
+      "name": "Verona",
+      "logoURI": "https://raw.githubusercontent.com/unionlabs/token-lists/main/logos/VERONA.png"
     },
     {
       "chainId": "xion-testnet-2",
@@ -33,6 +33,6 @@
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 0
+    "patch": 1
   }
 }
