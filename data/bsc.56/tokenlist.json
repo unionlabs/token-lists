@@ -28,6 +28,14 @@
       "decimals": 8,
       "name": "Coffer Bitcoin",
       "logoURI": "https://raw.githubusercontent.com/unionlabs/token-lists/main/logos/CoBTC.svg"
+    },
+    {
+      "chainId": "56",
+      "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+      "symbol": "VRIA",
+      "decimals": 18,
+      "name": "Vestria",
+      "logoURI": "https://raw.githubusercontent.com/unionlabs/token-lists/main/logos/VRIA.svg"
     }
   ],
   "version": {
